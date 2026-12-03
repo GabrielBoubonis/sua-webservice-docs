@@ -1,0 +1,52 @@
+@startuml secuencia-agendar-lote
+title SUA Webservices — Secuencia: agendar un lote
+
+skinparam roundcorner 10
+skinparam shadowing false
+skinparam sequence {
+  ParticipantBackgroundColor #FBFBF8
+  ParticipantBorderColor #2C3E50
+  LifeLineBorderColor #2C3E50
+  ArrowColor #2C3E50
+}
+
+actor "Operador" as op
+participant "Frontend\n(React)" as fe
+participant "Backend\n(Express)" as be
+database "MongoDB" as db
+
+op -> fe : Elige Resolución o Derivación
+op -> fe : Carga el archivo CSV
+fe -> fe : parseRequestCsv (PapaParse)\nválidos / duplicados / inválidos
+fe --> op : Vista previa con el estado de cada fila
+
+alt Hay filas inválidas
+  fe --> op : "Corregí el archivo"\n(botón deshabilitado)
+else Archivo correcto
+  op -> fe : Completa solución, área y fechas
+  fe --> op : "Listo para agendar"
+  op -> fe : Agendar
+  fe --> op : Diálogo de confirmación\n(cantidad, área, fecha)
+  op -> fe : Confirma
+  fe -> be : POST /api/batches\nAuthorization: Bearer JWT
+  be -> be : passport-jwt + requirePermission("lotes.crear")
+  alt Sin permiso
+    be --> fe : 403
+    fe --> op : Mensaje de error
+  else Con permiso
+    be -> be : Validar ids (enteros positivos, máx. 5000)\ny fecha de ejecución futura
+    alt Datos inválidos
+      be --> fe : 400 con el detalle
+      fe --> op : Mensaje de error
+    else Datos válidos
+      be -> be : Quitar ids duplicados
+      be -> db : Crear Lote (PENDING, user, scheduledAt)
+      be -> db : Crear un RegistroLote por id (PENDING)
+      db --> be : OK
+      be --> fe : 200 "Lote creado y agendado"\n(batchId, totalRecords, duplicatesRemoved)
+      fe --> op : "Lote agendado" y pasa a Estado de cargas
+    end
+  end
+end
+
+@enduml

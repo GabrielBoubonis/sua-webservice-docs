@@ -1,0 +1,90 @@
+@startuml casos-de-uso
+title SUA Webservices — Diagrama de casos de uso
+
+left to right direction
+skinparam roundcorner 10
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam usecase {
+  BackgroundColor #FBFBF8
+  BorderColor #2C3E50
+}
+skinparam actor {
+  BorderColor #2C3E50
+}
+
+actor "Consulta" as consulta
+actor "Operador" as operador
+actor "Supervisor" as supervisor
+actor "Administrador" as admin
+actor "Solicitante" as solicitante
+actor "Encargado de\nvehículos" as encargado
+actor "Planificador\n(proceso cada 5 min)" as planificador
+actor "API SUA v2\n(gateway)" as api <<sistema>>
+
+rectangle "SUA Webservices" {
+  usecase "CU-01 Iniciar sesión" as CU01
+  usecase "CU-02 Gestionar usuarios y roles" as CU02
+  usecase "CU-03 Blanquear contraseña\nde un usuario" as CU03
+  usecase "CU-04 Cambiar la contraseña propia" as CU04
+
+  usecase "CU-05 Agendar un lote" as CU05
+  usecase "CU-06 Validar el archivo CSV" as CU06
+  usecase "CU-07 Procesar un lote programado" as CU07
+  usecase "CU-08 Consultar el estado de cargas" as CU08
+  usecase "CU-09 Descargar resultados\ny errores de un lote" as CU09
+  usecase "CU-10 Cancelar un lote" as CU10
+  usecase "CU-11 Reprogramar un lote" as CU11
+  usecase "CU-12 Eliminar un lote" as CU12
+
+  usecase "CU-13 Solicitar un vehículo\n(propuesto)" as CU13
+  usecase "CU-14 Gestionar una solicitud\nde vehículo (propuesto)" as CU14
+  usecase "CU-15 Responder una propuesta\n(propuesto)" as CU15
+}
+
+' Todos los usuarios con acceso
+consulta --> CU01
+consulta --> CU04
+consulta --> CU08
+consulta --> CU09
+
+operador --> CU05
+operador --> CU08
+operador --> CU10
+operador --> CU11
+
+supervisor --> CU05
+supervisor --> CU08
+supervisor --> CU10
+supervisor --> CU11
+supervisor --> CU12
+
+admin --> CU02
+admin --> CU03
+
+solicitante --> CU13
+solicitante --> CU15
+encargado --> CU14
+
+planificador --> CU07
+CU07 --> api
+
+CU05 ..> CU06 : <<include>>
+CU09 ..> CU08 : <<extend>>
+CU10 ..> CU08 : <<extend>>
+CU11 ..> CU08 : <<extend>>
+CU12 ..> CU08 : <<extend>>
+CU15 ..> CU13 : <<extend>>
+
+note right of CU10
+  Operador: solo lotes propios.
+  Supervisor: lotes de cualquiera.
+end note
+
+note bottom of admin
+  El Administrador tiene además
+  todos los permisos de los demás roles.
+  Todos los roles inician CU-01 y CU-04.
+end note
+
+@enduml

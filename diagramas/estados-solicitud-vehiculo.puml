@@ -1,0 +1,41 @@
+@startuml estados-solicitud-vehiculo
+title SUA Webservices — Estados de una solicitud de vehículo (Rodados, propuesto)
+
+skinparam roundcorner 10
+skinparam shadowing false
+skinparam state {
+  BackgroundColor #FBFBF8
+  BorderColor #2C3E50
+}
+
+state "PENDIENTE\nPendiente" as PENDIENTE
+state "EN_NEGOCIACION\nEn negociación" as EN_NEGOCIACION
+state "ASIGNADA\nAsignada" as ASIGNADA
+state "FINALIZADA\nFinalizada" as FINALIZADA
+state "RECHAZADA\nRechazada" as RECHAZADA
+state "CANCELADA\nCancelada" as CANCELADA
+
+[*] --> PENDIENTE : Solicitante crea el pedido (CU-13)
+
+PENDIENTE --> ASIGNADA : Encargado asigna\nvehículo y chofer (CU-14)
+PENDIENTE --> EN_NEGOCIACION : Encargado propone otra fecha,\nhorario o tipo (CU-14)
+PENDIENTE --> RECHAZADA : Encargado rechaza\ncon motivo (CU-14)
+PENDIENTE --> CANCELADA : Solicitante cancela
+
+EN_NEGOCIACION --> PENDIENTE : Solicitante acepta la propuesta (CU-15)\nvuelve al Encargado con los datos nuevos
+EN_NEGOCIACION --> CANCELADA : Solicitante rechaza la propuesta (CU-15)
+EN_NEGOCIACION --> RECHAZADA : Encargado rechaza
+
+ASIGNADA --> FINALIZADA : Encargado marca el fin\ndel uso del vehículo
+ASIGNADA --> CANCELADA : se cancela antes de la fecha
+
+FINALIZADA --> [*]
+RECHAZADA --> [*]
+CANCELADA --> [*]
+
+note right of EN_NEGOCIACION
+  Cada propuesta, aceptación, rechazo y asignación
+  queda como MensajeSolicitud en el hilo (RF-46).
+end note
+
+@enduml

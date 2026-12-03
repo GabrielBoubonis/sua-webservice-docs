@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Arial, sans-serif">
+<title>04 — Estado de cargas</title>
+<rect width="1280" height="800" fill="#f5f5f5"/>
+<rect x="0" y="0" width="1280" height="56" rx="0" fill="#2c3e50" stroke="none" stroke-width="1"/>
+<rect x="24" y="14" width="28" height="28" rx="4" fill="#7f8c8d" stroke="none" stroke-width="1"/>
+<text x="62" y="26" font-size="11" fill="#bdc3c7" font-weight="normal" text-anchor="start">Parques y Paseos</text>
+<text x="62" y="43" font-size="15" fill="#fff" font-weight="bold" text-anchor="start">SUA Webservices</text>
+<text x="336.0" y="33" font-size="13" fill="#bdc3c7" font-weight="normal" text-anchor="middle">Inicio</text>
+<text x="436.0" y="33" font-size="13" fill="#bdc3c7" font-weight="normal" text-anchor="middle">Gestión SUA</text>
+<rect x="500" y="12" width="152" height="32" rx="5" fill="#3d566e" stroke="none" stroke-width="1"/>
+<text x="576.0" y="33" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">Estado de cargas</text>
+<text x="700.0" y="33" font-size="13" fill="#bdc3c7" font-weight="normal" text-anchor="middle">Rodados</text>
+<text x="792.0" y="33" font-size="13" fill="#bdc3c7" font-weight="normal" text-anchor="middle">Usuarios</text>
+<circle cx="1150" cy="28" r="15" fill="#7f8c8d" stroke="none"/>
+<text x="1150" y="33" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle">GB</text>
+<text x="1174" y="33" font-size="13" fill="#ecf0f1" font-weight="normal" text-anchor="start">Gabriel B. ▾</text>
+<rect x="0" y="56" width="1280" height="110" rx="0" fill="#3d4f60" stroke="none" stroke-width="1"/>
+<text x="40" y="98" font-size="24" fill="#fff" font-weight="bold" text-anchor="start">Estado de cargas</text>
+<text x="40" y="124" font-size="13" fill="#cfd8dc" font-weight="normal" text-anchor="start">Lotes agendados, en proceso y completados · se actualiza solo</text>
+<rect x="640" y="90" width="84" height="32" rx="16" fill="#5d7286" stroke="#7f8c8d" stroke-width="1"/>
+<text x="654" y="111" font-size="12" fill="#fff" font-weight="bold" text-anchor="start">Todos</text>
+<text x="712" y="111" font-size="11" fill="#fff" font-weight="bold" text-anchor="end">28</text>
+<rect x="732" y="90" width="124" height="32" rx="16" fill="none" stroke="#7f8c8d" stroke-width="1"/>
+<text x="746" y="111" font-size="12" fill="#cfd8dc" font-weight="normal" text-anchor="start">Pendientes</text>
+<text x="844" y="111" font-size="11" fill="#fff" font-weight="bold" text-anchor="end">4</text>
+<rect x="864" y="90" width="124" height="32" rx="16" fill="none" stroke="#7f8c8d" stroke-width="1"/>
+<text x="878" y="111" font-size="12" fill="#cfd8dc" font-weight="normal" text-anchor="start">En proceso</text>
+<text x="976" y="111" font-size="11" fill="#fff" font-weight="bold" text-anchor="end">1</text>
+<rect x="996" y="90" width="132" height="32" rx="16" fill="none" stroke="#7f8c8d" stroke-width="1"/>
+<text x="1010" y="111" font-size="12" fill="#cfd8dc" font-weight="normal" text-anchor="start">Completados</text>
+<text x="1116" y="111" font-size="11" fill="#fff" font-weight="bold" text-anchor="end">21</text>
+<rect x="1136" y="90" width="124" height="32" rx="16" fill="none" stroke="#7f8c8d" stroke-width="1"/>
+<text x="1150" y="111" font-size="12" fill="#cfd8dc" font-weight="normal" text-anchor="start">Cancelados</text>
+<text x="1248" y="111" font-size="11" fill="#fff" font-weight="bold" text-anchor="end">2</text>
+<rect x="40" y="186" width="1200" height="560" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<rect x="56" y="202" width="1168" height="36" rx="0" fill="#eee" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="225" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Ejecución</text>
+<text x="208" y="225" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Tipo</text>
+<text x="418" y="225" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Cargado por</text>
+<text x="568" y="225" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Registros</text>
+<text x="668" y="225" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Estado</text>
+<text x="918" y="225" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Acciones</text>
+<line x1="56" y1="302" x2="1224" y2="302" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="265" font-size="13" fill="#333" font-weight="normal" text-anchor="start">03/12 14:30</text>
+<text x="208" y="258" font-size="13" fill="#333" font-weight="normal" text-anchor="start">Resolución</text>
+<text x="208" y="273" font-size="11" fill="#888" font-weight="normal" text-anchor="start">resuelve 03/12 09:00</text>
+<text x="418" y="265" font-size="13" fill="#333" font-weight="normal" text-anchor="start">mramire7</text>
+<text x="568" y="265" font-size="13" fill="#333" font-weight="normal" text-anchor="start">45</text>
+<rect x="668" y="246" width="75.4" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="678" cy="257" r="4" fill="#aaa" stroke="none"/>
+<text x="686" y="261" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Pendiente</text>
+<rect x="918" y="249" width="109" height="26" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="972.5" y="266" font-size="11" fill="#444" font-weight="normal" text-anchor="middle">Cambiar fecha</text>
+<rect x="1033" y="249" width="74" height="26" rx="4" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="1070.0" y="266" font-size="11" fill="#222" font-weight="bold" text-anchor="middle">Cancelar</text>
+<line x1="56" y1="366" x2="1224" y2="366" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="329" font-size="13" fill="#333" font-weight="normal" text-anchor="start">03/12 10:00</text>
+<text x="208" y="322" font-size="13" fill="#333" font-weight="normal" text-anchor="start">Resolución</text>
+<text x="208" y="337" font-size="11" fill="#888" font-weight="normal" text-anchor="start">resuelve 02/12 18:00</text>
+<text x="418" y="329" font-size="13" fill="#333" font-weight="normal" text-anchor="start">gboubon0</text>
+<text x="568" y="329" font-size="13" fill="#333" font-weight="normal" text-anchor="start">812</text>
+<rect x="668" y="310" width="108.39999999999999" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="678" cy="321" r="4" fill="#555" stroke="none"/>
+<text x="686" y="325" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Procesando 64%</text>
+<rect x="668" y="340" width="150" height="6" rx="4" fill="#e5e5e5" stroke="none" stroke-width="1"/>
+<rect x="668" y="340" width="96.0" height="6" rx="4" fill="#777" stroke="none" stroke-width="1"/>
+<line x1="56" y1="430" x2="1224" y2="430" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="393" font-size="13" fill="#333" font-weight="normal" text-anchor="start">02/12 08:00</text>
+<text x="208" y="386" font-size="13" fill="#333" font-weight="normal" text-anchor="start">Derivación</text>
+<text x="208" y="401" font-size="11" fill="#888" font-weight="normal" text-anchor="start">a área 2115</text>
+<text x="418" y="393" font-size="13" fill="#333" font-weight="normal" text-anchor="start">qa.operador</text>
+<text x="568" y="393" font-size="13" fill="#333" font-weight="normal" text-anchor="start">120</text>
+<rect x="668" y="374" width="82.0" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="678" cy="385" r="4" fill="#555" stroke="none"/>
+<text x="686" y="389" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Completado</text>
+<rect x="668" y="404" width="150" height="6" rx="4" fill="#e5e5e5" stroke="none" stroke-width="1"/>
+<rect x="668" y="404" width="150" height="6" rx="4" fill="#777" stroke="none" stroke-width="1"/>
+<rect x="918" y="377" width="88" height="26" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="962.0" y="394" font-size="11" fill="#444" font-weight="normal" text-anchor="middle">Resultados</text>
+<line x1="56" y1="494" x2="1224" y2="494" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="457" font-size="13" fill="#333" font-weight="normal" text-anchor="start">01/12 22:00</text>
+<text x="208" y="450" font-size="13" fill="#333" font-weight="normal" text-anchor="start">Resolución</text>
+<text x="208" y="465" font-size="11" fill="#888" font-weight="normal" text-anchor="start">resuelve 01/12 12:00</text>
+<text x="418" y="457" font-size="13" fill="#333" font-weight="normal" text-anchor="start">mramire7</text>
+<text x="568" y="457" font-size="13" fill="#333" font-weight="normal" text-anchor="start">2300</text>
+<rect x="668" y="438" width="161.2" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="678" cy="449" r="4" fill="#333" stroke="none"/>
+<text x="686" y="453" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Completado con errores</text>
+<rect x="668" y="468" width="150" height="6" rx="4" fill="#e5e5e5" stroke="none" stroke-width="1"/>
+<rect x="668" y="468" width="150" height="6" rx="4" fill="#777" stroke="none" stroke-width="1"/>
+<rect x="918" y="441" width="88" height="26" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="962.0" y="458" font-size="11" fill="#444" font-weight="normal" text-anchor="middle">Resultados</text>
+<rect x="1012" y="441" width="67" height="26" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="1045.5" y="458" font-size="11" fill="#444" font-weight="normal" text-anchor="middle">Errores</text>
+<line x1="56" y1="558" x2="1224" y2="558" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="521" font-size="13" fill="#333" font-weight="normal" text-anchor="start">30/11 09:00</text>
+<text x="208" y="514" font-size="13" fill="#333" font-weight="normal" text-anchor="start">Resolución</text>
+<text x="208" y="529" font-size="11" fill="#888" font-weight="normal" text-anchor="start">resuelve 29/11 10:00</text>
+<text x="418" y="521" font-size="13" fill="#333" font-weight="normal" text-anchor="start">gboubon0</text>
+<text x="568" y="521" font-size="13" fill="#333" font-weight="normal" text-anchor="start">90</text>
+<rect x="668" y="502" width="75.4" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="678" cy="513" r="4" fill="#bbb" stroke="none"/>
+<text x="686" y="517" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Cancelado</text>
+<rect x="918" y="505" width="109" height="26" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="972.5" y="522" font-size="11" fill="#444" font-weight="normal" text-anchor="middle">Cambiar fecha</text>
+<rect x="1033" y="505" width="74" height="26" rx="4" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="1070.0" y="522" font-size="11" fill="#222" font-weight="bold" text-anchor="middle">Eliminar</text>
+<line x1="56" y1="622" x2="1224" y2="622" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="585" font-size="13" fill="#333" font-weight="normal" text-anchor="start">29/11 07:30</text>
+<text x="208" y="578" font-size="13" fill="#333" font-weight="normal" text-anchor="start">Derivación</text>
+<text x="208" y="593" font-size="11" fill="#888" font-weight="normal" text-anchor="start">a área 2098</text>
+<text x="418" y="585" font-size="13" fill="#333" font-weight="normal" text-anchor="start">qa.operador</text>
+<text x="568" y="585" font-size="13" fill="#333" font-weight="normal" text-anchor="start">15</text>
+<rect x="668" y="566" width="161.2" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="678" cy="577" r="4" fill="#333" stroke="none"/>
+<text x="686" y="581" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Completado con errores</text>
+<rect x="668" y="596" width="150" height="6" rx="4" fill="#e5e5e5" stroke="none" stroke-width="1"/>
+<rect x="668" y="596" width="150" height="6" rx="4" fill="#777" stroke="none" stroke-width="1"/>
+<rect x="918" y="569" width="67" height="26" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="951.5" y="586" font-size="11" fill="#444" font-weight="normal" text-anchor="middle">Errores</text>
+<rect x="991" y="569" width="74" height="26" rx="4" fill="#fff" stroke="#666" stroke-width="1.5"/>
+<text x="1028.0" y="586" font-size="11" fill="#222" font-weight="bold" text-anchor="middle">Eliminar</text>
+<text x="56" y="640" font-size="11" fill="#888" font-weight="normal" text-anchor="start">Cambiar fecha y Cancelar: lotes propios (Operador) o de cualquiera (Supervisor), con más de 15 minutos de margen.</text>
+<text x="56" y="658" font-size="11" fill="#888" font-weight="normal" text-anchor="start">Eliminar: solo Supervisor, en lotes cancelados o sin ningún registro exitoso. Las acciones en rojo piden confirmación.</text>
+<rect x="0" y="760" width="1280" height="40" rx="0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="40" y="785" font-size="11" fill="#666" font-weight="normal" text-anchor="start">Dirección General de Parques y Paseos · Municipalidad de Rosario</text>
+<text x="1240" y="785" font-size="11" fill="#666" font-weight="normal" text-anchor="end">Desarrollado por el CIL</text>
+</svg>

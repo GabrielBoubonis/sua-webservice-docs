@@ -1,0 +1,48 @@
+@startuml estados-lote
+title SUA Webservices — Estados de un lote y de sus registros
+
+skinparam roundcorner 10
+skinparam shadowing false
+skinparam state {
+  BackgroundColor #FBFBF8
+  BorderColor #2C3E50
+}
+
+state "Lote (Batch.status)" as LoteGrp {
+  state "PENDING\nPendiente" as PENDING
+  state "PROCESSING\nProcesando" as PROCESSING
+  state "COMPLETED\nCompletado" as COMPLETED
+  state "CANCELED\nCancelado" as CANCELED
+  state "Eliminado\n(lógico)" as DELETED
+
+  [*] --> PENDING : Agendar (CU-05)\nCSV válido, fecha futura
+  PENDING --> PENDING : Reprogramar (CU-11)\n[faltan 15 min o más]
+  PENDING --> CANCELED : Cancelar (CU-10)
+  CANCELED --> PENDING : Reprogramar (CU-11)\ncon nueva fecha
+  PENDING --> PROCESSING : Planificador\n[scheduledAt <= ahora]
+  PROCESSING --> COMPLETED : todos los registros procesados\n(o falla inesperada del lote)
+  CANCELED --> DELETED : Eliminar (CU-12)
+  COMPLETED --> DELETED : Eliminar (CU-12)\n[ningún registro exitoso]
+  COMPLETED --> [*]
+  DELETED --> [*]
+}
+
+state "Registro (BatchItem.status)" as ItemGrp {
+  state "PENDING\nPendiente" as IP
+  state "SUCCESS\nExitoso" as IS
+  state "ERROR\nCon error" as IE
+
+  [*] --> IP
+  IP --> IS : la API responde\nHTTP 200 OK
+  IP --> IE : otro código (incluidos otros 2xx\ny redirecciones), timeout\no error de conexión
+  IS --> [*]
+  IE --> [*] : se reintenta cargando\nerrores_lote.csv en un lote nuevo
+}
+
+note bottom of LoteGrp
+  Cancelar y reprogramar: Operador solo sus lotes, Supervisor cualquiera.
+  La pantalla ofrece las acciones con más de 15 minutos de margen.
+  "Completado con errores" sigue siendo COMPLETED: lo indica errorsCount.
+end note
+
+@enduml

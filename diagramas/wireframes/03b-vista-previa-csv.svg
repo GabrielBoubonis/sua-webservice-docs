@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Arial, sans-serif">
+<title>03 — Gestión SUA (vista previa)</title>
+<rect width="1280" height="800" fill="#f5f5f5"/>
+<rect x="0" y="0" width="1280" height="56" rx="0" fill="#2c3e50" stroke="none" stroke-width="1"/>
+<rect x="24" y="14" width="28" height="28" rx="4" fill="#7f8c8d" stroke="none" stroke-width="1"/>
+<text x="62" y="26" font-size="11" fill="#bdc3c7" font-weight="normal" text-anchor="start">Parques y Paseos</text>
+<text x="62" y="43" font-size="15" fill="#fff" font-weight="bold" text-anchor="start">SUA Webservices</text>
+<text x="336.0" y="33" font-size="13" fill="#bdc3c7" font-weight="normal" text-anchor="middle">Inicio</text>
+<rect x="380" y="12" width="112" height="32" rx="5" fill="#3d566e" stroke="none" stroke-width="1"/>
+<text x="436.0" y="33" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">Gestión SUA</text>
+<text x="576.0" y="33" font-size="13" fill="#bdc3c7" font-weight="normal" text-anchor="middle">Estado de cargas</text>
+<text x="700.0" y="33" font-size="13" fill="#bdc3c7" font-weight="normal" text-anchor="middle">Rodados</text>
+<text x="792.0" y="33" font-size="13" fill="#bdc3c7" font-weight="normal" text-anchor="middle">Usuarios</text>
+<circle cx="1150" cy="28" r="15" fill="#7f8c8d" stroke="none"/>
+<text x="1150" y="33" font-size="11" fill="#fff" font-weight="bold" text-anchor="middle">GB</text>
+<text x="1174" y="33" font-size="13" fill="#ecf0f1" font-weight="normal" text-anchor="start">Gabriel B. ▾</text>
+<rect x="0" y="56" width="1280" height="110" rx="0" fill="#3d4f60" stroke="none" stroke-width="1"/>
+<text x="40" y="98" font-size="24" fill="#fff" font-weight="bold" text-anchor="start">Gestión SUA</text>
+<text x="40" y="124" font-size="13" fill="#cfd8dc" font-weight="normal" text-anchor="start">Resolución o derivación masiva de solicitudes</text>
+<rect x="900" y="86" width="150" height="36" rx="5" fill="#5d7286" stroke="none" stroke-width="1"/>
+<text x="975" y="109" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">Resolución</text>
+<rect x="1056" y="86" width="150" height="36" rx="5" fill="none" stroke="#7f8c8d" stroke-width="1"/>
+<text x="1131" y="109" font-size="13" fill="#cfd8dc" font-weight="normal" text-anchor="middle">Derivación</text>
+<rect x="40" y="186" width="760" height="480" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<text x="60" y="216" font-size="16" fill="#222" font-weight="bold" text-anchor="start">1. Solicitudes</text>
+<text x="60" y="236" font-size="12" fill="#777" font-weight="normal" text-anchor="start">Archivo CSV con la columna id (o id_solicitud, solicitud, nro_solicitud)</text>
+<rect x="60" y="252" width="720" height="48" rx="6" fill="#f2f2f2" stroke="#ccc" stroke-width="1"/>
+<text x="76" y="281" font-size="13" fill="#333" font-weight="bold" text-anchor="start">📄 solicitudes_noviembre.csv</text>
+<rect x="330" y="265" width="88.6" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="340" cy="276" r="4" fill="#777" stroke="none"/>
+<text x="348" y="280" font-size="11" fill="#333" font-weight="normal" text-anchor="start">812 válidos</text>
+<rect x="426.6" y="265" width="95.19999999999999" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="436.6" cy="276" r="4" fill="#777" stroke="none"/>
+<text x="444.6" y="280" font-size="11" fill="#333" font-weight="normal" text-anchor="start">3 duplicados</text>
+<rect x="529.8" y="265" width="88.6" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="539.8" cy="276" r="4" fill="#777" stroke="none"/>
+<text x="547.8" y="280" font-size="11" fill="#333" font-weight="normal" text-anchor="start">2 inválidos</text>
+<text x="764" y="281" font-size="12" fill="#555" font-weight="normal" text-anchor="end">Quitar</text>
+<text x="60" y="328" font-size="13" fill="#333" font-weight="bold" text-anchor="start">Vista previa</text>
+<rect x="620" y="312" width="160" height="26" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="632" y="330" font-size="12" fill="#444" font-weight="normal" text-anchor="start">Solo con problemas</text>
+<rect x="60" y="350" width="720" height="36" rx="0" fill="#eee" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="373" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Fila</text>
+<text x="152" y="373" font-size="12" fill="#555" font-weight="bold" text-anchor="start">id</text>
+<text x="392" y="373" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Estado</text>
+<line x1="60" y1="430" x2="780" y2="430" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="413" font-size="13" fill="#333" font-weight="normal" text-anchor="start">1</text>
+<text x="152" y="413" font-size="13" fill="#333" font-weight="normal" text-anchor="start">8148633</text>
+<rect x="392" y="397" width="55.599999999999994" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="402" cy="408" r="4" fill="#777" stroke="none"/>
+<text x="410" y="412" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Válido</text>
+<line x1="60" y1="474" x2="780" y2="474" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="457" font-size="13" fill="#333" font-weight="normal" text-anchor="start">2</text>
+<text x="152" y="457" font-size="13" fill="#333" font-weight="normal" text-anchor="start">8148745</text>
+<rect x="392" y="441" width="55.599999999999994" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="402" cy="452" r="4" fill="#777" stroke="none"/>
+<text x="410" y="456" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Válido</text>
+<line x1="60" y1="518" x2="780" y2="518" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="501" font-size="13" fill="#333" font-weight="normal" text-anchor="start">3</text>
+<text x="152" y="501" font-size="13" fill="#333" font-weight="normal" text-anchor="start">8148633</text>
+<rect x="392" y="485" width="141.39999999999998" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="402" cy="496" r="4" fill="#aaa" stroke="none"/>
+<text x="410" y="500" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Duplicado, se omite</text>
+<line x1="60" y1="562" x2="780" y2="562" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="545" font-size="13" fill="#333" font-weight="normal" text-anchor="start">4</text>
+<text x="152" y="545" font-size="13" fill="#333" font-weight="normal" text-anchor="start">81A8747</text>
+<rect x="392" y="529" width="88.6" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="402" cy="540" r="4" fill="#333" stroke="none"/>
+<text x="410" y="544" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Id inválido</text>
+<line x1="60" y1="606" x2="780" y2="606" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="589" font-size="13" fill="#333" font-weight="normal" text-anchor="start">5</text>
+<text x="152" y="589" font-size="13" fill="#333" font-weight="normal" text-anchor="start"></text>
+<rect x="392" y="573" width="88.6" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="402" cy="584" r="4" fill="#333" stroke="none"/>
+<text x="410" y="588" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Id inválido</text>
+<line x1="60" y1="650" x2="780" y2="650" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="633" font-size="13" fill="#333" font-weight="normal" text-anchor="start">6</text>
+<text x="152" y="633" font-size="13" fill="#333" font-weight="normal" text-anchor="start">8148750</text>
+<rect x="392" y="617" width="55.599999999999994" height="22" rx="11" fill="#eee" stroke="#ccc" stroke-width="1"/>
+<circle cx="402" cy="628" r="4" fill="#777" stroke="none"/>
+<text x="410" y="632" font-size="11" fill="#333" font-weight="normal" text-anchor="start">Válido</text>
+<text x="60" y="656" font-size="11" fill="#888" font-weight="normal" text-anchor="start">Se muestran hasta 200 filas. Las filas inválidas bloquean el agendado (RF-18).</text>
+<rect x="820" y="186" width="420" height="230" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<text x="840" y="216" font-size="16" fill="#222" font-weight="bold" text-anchor="start">2. Solución</text>
+<text x="840" y="241" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Leyenda</text>
+<rect x="840" y="248" width="380" height="36" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="850" y="271.0" font-size="13" fill="#999" font-weight="normal" text-anchor="start">Elegir una leyenda frecuente…</text>
+<rect x="840" y="300" width="380" height="96" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="850" y="322" font-size="13" fill="#999" font-weight="normal" text-anchor="start">Texto de la solución que verá el vecino</text>
+<rect x="820" y="430" width="420" height="236" rx="8" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<text x="840" y="460" font-size="16" fill="#222" font-weight="bold" text-anchor="start">3. Área y fechas</text>
+<text x="840" y="485" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Área que resuelve</text>
+<rect x="840" y="492" width="380" height="36" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="850" y="515.0" font-size="13" fill="#999" font-weight="normal" text-anchor="start">2098 — Arbolado</text>
+<text x="840" y="553" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Fecha de resolución</text>
+<rect x="840" y="560" width="182" height="36" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="850" y="583.0" font-size="13" fill="#999" font-weight="normal" text-anchor="start">dd/mm/aaaa hh:mm</text>
+<text x="1038" y="553" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Fecha de ejecución</text>
+<rect x="1038" y="560" width="182" height="36" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="1048" y="583.0" font-size="13" fill="#999" font-weight="normal" text-anchor="start">dd/mm/aaaa hh:mm</text>
+<text x="840" y="620" font-size="11" fill="#888" font-weight="normal" text-anchor="start">La ejecución debe ser futura (RF-21).</text>
+<rect x="0" y="690" width="1280" height="70" rx="0" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="720" font-size="13" fill="#333" font-weight="bold" text-anchor="start">Falta: corregir 2 filas inválidas, fecha de ejecución</text>
+<rect x="40" y="732" width="400" height="8" rx="4" fill="#e5e5e5" stroke="none" stroke-width="1"/>
+<rect x="40" y="732" width="240.0" height="8" rx="4" fill="#777" stroke="none" stroke-width="1"/>
+<rect x="1040" y="708" width="200" height="36" rx="5" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="1140.0" y="731.0" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">Agendar lote</text>
+<rect x="1040" y="708" width="200" height="36" rx="5" fill="#fff" stroke="none" stroke-width="1"/>
+<rect x="1040" y="708" width="200" height="36" rx="5" fill="#ccc" stroke="#bbb" stroke-width="1"/>
+<text x="1140" y="731" font-size="13" fill="#888" font-weight="bold" text-anchor="middle">Agendar lote</text>
+<text x="1040" y="702" font-size="11" fill="#888" font-weight="normal" text-anchor="start">Deshabilitado hasta completar</text>
+<rect x="0" y="760" width="1280" height="40" rx="0" fill="#e0e0e0" stroke="none" stroke-width="1"/>
+<text x="40" y="785" font-size="11" fill="#666" font-weight="normal" text-anchor="start">Dirección General de Parques y Paseos · Municipalidad de Rosario</text>
+<text x="1240" y="785" font-size="11" fill="#666" font-weight="normal" text-anchor="end">Desarrollado por el CIL</text>
+</svg>

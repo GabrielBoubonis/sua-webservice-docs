@@ -1,0 +1,146 @@
+@startuml er
+title SUA Webservices — Modelo entidad-relación
+
+hide circle
+hide methods
+skinparam roundcorner 10
+skinparam shadowing false
+skinparam linetype ortho
+skinparam class {
+  BackgroundColor #FBFBF8
+  BorderColor #2C3E50
+  HeaderBackgroundColor #2C3E50
+  HeaderFontColor #FFFFFF
+}
+
+entity "Usuario (User)" as Usuario {
+  * _id : ObjectId <<PK>>
+  --
+  * email : string <<único>>
+  * name : string
+  * surname : string
+  * password : string (hash bcrypt)
+  passwordChangedAt : date
+  isAdmin : boolean
+  suaRole : consulta | operador | supervisor | null
+  rodadosRole : solicitante | encargado | null
+  area : string | null
+  deleted, deletedAt
+  createdAt, updatedAt
+}
+
+entity "Lote (Batch)" as Lote {
+  * _id : ObjectId <<PK>>
+  --
+  * processType : RESOLUCION | DERIVACION
+  idArea : int
+  date : string (DD/MM/YYYY HH:MM:SS)
+  extraData : { legend, idAreaDerivada }
+  * user : ObjectId <<FK Usuario>>
+  totalRecords : int
+  processed : int
+  errorsCount : int
+  * scheduledAt : date
+  * status : PENDING | PROCESSING | COMPLETED | CANCELED
+  deleted, deletedAt
+  createdAt, updatedAt
+}
+
+entity "RegistroLote (BatchItem)" as Registro {
+  * _id : ObjectId <<PK>>
+  --
+  * batch : ObjectId <<FK Lote>>
+  requestId : string
+  sua, year : string (solo API v1)
+  * status : PENDING | SUCCESS | ERROR
+  apiResponse : object
+  errorDetail : string
+  processedAt : date
+}
+
+entity "Vehiculo (Vehicle)" as Vehiculo {
+  * _id : ObjectId <<PK>>
+  --
+  * plate : string <<único>>
+  brand, model, year
+  type : string (13 tipos)
+  engineNumber, chassisNumber, rnpa, seccional
+  maxHours : int
+  contractDuration : int
+  contractStartDate : date
+  owner : ObjectId <<FK Propietario>>
+  currentDriver : ObjectId <<FK Chofer>>
+  status : AVAILABLE | MAINTENANCE | OUT_OF_SERVICE
+}
+
+entity "Chofer (Driver)" as Chofer {
+  * _id : ObjectId <<PK>>
+  --
+  * nationalId : string <<único>>
+  name, surname
+  taxId : string
+  nationality, email
+  realAddress, legalAddress
+  active : boolean
+}
+
+entity "Propietario (Owner)" as Propietario {
+  * _id : ObjectId <<PK>>
+  --
+  * taxId : string <<único>>
+  name : string
+  nationality, email
+  realAddress, legalAddress
+  active : boolean
+}
+
+entity "TarifaVehiculo (VehicleRate)" as Tarifa {
+  * _id : ObjectId <<PK>>
+  --
+  * vehicleType : string
+  * hourlyRate : decimal
+  * validFrom : date
+  decreeNumber : string
+}
+
+entity "SolicitudVehiculo (propuesta)" as Solicitud {
+  * _id : ObjectId <<PK>>
+  --
+  * area : string
+  * createdBy : ObjectId <<FK Usuario>>
+  * date, startTime, endTime
+  destination, reason : string
+  passengers : int
+  vehicleType : string
+  needsDriver : boolean
+  * status : PENDIENTE | EN_NEGOCIACION | ASIGNADA\n| FINALIZADA | RECHAZADA | CANCELADA
+  vehicle : ObjectId <<FK Vehiculo>> | null
+  driver : ObjectId <<FK Chofer>> | null
+  rejectionReason : string | null
+}
+
+entity "MensajeSolicitud (propuesta)" as Mensaje {
+  * _id : ObjectId <<PK>>
+  --
+  * request : ObjectId <<FK SolicitudVehiculo>>
+  * author : ObjectId <<FK Usuario>>
+  * kind : MENSAJE | PROPUESTA | ACEPTACION\n| RECHAZO | ASIGNACION | CANCELACION
+  text : string
+  proposal : object | null
+  createdAt : date
+}
+
+Usuario ||--o{ Lote : carga
+Lote ||--|{ Registro : contiene
+
+Propietario ||--o{ Vehiculo : posee
+Chofer |o--o{ Vehiculo : "chofer actual"
+Tarifa .. Vehiculo : "por tipo\n(sin referencia)"
+
+Usuario ||--o{ Solicitud : crea
+Solicitud ||--o{ Mensaje : tiene
+Usuario ||--o{ Mensaje : escribe
+Vehiculo |o--o{ Solicitud : "asignado a"
+Chofer |o--o{ Solicitud : "asignado a"
+
+@enduml

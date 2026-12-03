@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Arial, sans-serif">
+<title>01 — Ingreso</title>
+<rect width="1280" height="800" fill="#f5f5f5"/>
+<rect x="0" y="0" width="640" height="800" rx="0" fill="#2c3e50" stroke="none" stroke-width="1"/>
+<rect x="80" y="220" width="56" height="56" rx="8" fill="#7f8c8d" stroke="none" stroke-width="1"/>
+<text x="80" y="320" font-size="14" fill="#bdc3c7" font-weight="normal" text-anchor="start">Municipalidad de Rosario · Parques y Paseos</text>
+<text x="80" y="370" font-size="40" fill="#fff" font-weight="bold" text-anchor="start">SUA Webservices</text>
+<text x="80" y="410" font-size="15" fill="#ecf0f1" font-weight="normal" text-anchor="start">Resolución y derivación masiva de solicitudes del SUA,</text>
+<text x="80" y="432" font-size="15" fill="#ecf0f1" font-weight="normal" text-anchor="start">agendadas y procesadas automáticamente.</text>
+<rect x="640" y="0" width="640" height="800" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<rect x="790" y="190" width="340" height="420" rx="10" fill="#fff" stroke="#ddd" stroke-width="1"/>
+<text x="820" y="240" font-size="24" fill="#222" font-weight="bold" text-anchor="start">Ingresar</text>
+<text x="820" y="264" font-size="13" fill="#777" font-weight="normal" text-anchor="start">Usá tu email institucional</text>
+<text x="820" y="303" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Email</text>
+<rect x="820" y="310" width="280" height="36" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="830" y="333.0" font-size="13" fill="#999" font-weight="normal" text-anchor="start">nombre@rosario.gob.ar</text>
+<text x="820" y="378" font-size="12" fill="#555" font-weight="bold" text-anchor="start">Contraseña</text>
+<rect x="820" y="385" width="280" height="36" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="830" y="408.0" font-size="13" fill="#999" font-weight="normal" text-anchor="start">••••••••</text>
+<text x="1080" y="408" font-size="13" fill="#999" font-weight="normal" text-anchor="start">👁</text>
+<rect x="820" y="438" width="16" height="16" rx="3" fill="#fff" stroke="#999" stroke-width="1"/>
+<text x="844" y="451" font-size="13" fill="#444" font-weight="normal" text-anchor="start">Recordar usuario</text>
+<rect x="820" y="476" width="280" height="40" rx="5" fill="#555" stroke="#555" stroke-width="1"/>
+<text x="960.0" y="501.0" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle">Ingresar</text>
+<rect x="820" y="532" width="280" height="44" rx="4" fill="#f2f2f2" stroke="#ccc" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="832" y="552" font-size="12" fill="#444" font-weight="bold" text-anchor="start">⚠ Usuario o contraseña incorrectos</text>
+<text x="832" y="568" font-size="11" fill="#888" font-weight="normal" text-anchor="start">(mensaje genérico, RF-02)</text>
+<text x="820" y="640" font-size="11" fill="#888" font-weight="normal" text-anchor="start">Sin conexión: "No se pudo conectar con el servidor".</text>
+</svg>

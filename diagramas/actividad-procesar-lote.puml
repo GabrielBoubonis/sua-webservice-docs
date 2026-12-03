@@ -1,0 +1,53 @@
+@startuml actividad-procesar-lote
+title SUA Webservices — Actividad: procesar lotes programados (cada 5 minutos)
+
+skinparam roundcorner 10
+skinparam shadowing false
+skinparam activity {
+  BackgroundColor #FBFBF8
+  BorderColor #2C3E50
+  DiamondBackgroundColor #FBFBF8
+  DiamondBorderColor #2C3E50
+}
+
+|Planificador (node-cron)|
+start
+:Se dispara la tarea programada;
+if (¿Hay una vuelta anterior en curso?) then (sí)
+  stop
+else (no)
+endif
+
+while (¿Hay un lote PENDING con scheduledAt <= ahora?) is (sí)
+  :Tomarlo y pasarlo a PROCESSING
+  en una sola operación atómica;
+  while (¿Quedan registros PENDING?) is (sí)
+    if (¿Tipo de lote?) then (Resolución)
+      :Armar PUT {ROSARIO_API_URL}/v2/solicitudes/{id}/resolver
+      con idArea, fecha (yyyy-MM-dd HH:mm:ss) y solucion;
+    else (Derivación)
+      :Armar PUT {ROSARIO_API_URL}/v2/solicitudes/{id}/derivar
+      con idAreaDerivada y solucion;
+    endif
+    |API SUA v2|
+    :Recibir la solicitud
+    (cabecera X-Gravitee-Api-Key);
+    :Responder con un código HTTP;
+    |Planificador (node-cron)|
+    if (¿Respuesta HTTP 200 OK?) then (sí)
+      :Registro → SUCCESS
+      (guarda apiResponse);
+    else (otro código / timeout 30 s / redirección)
+      :Registro → ERROR
+      con código y detalle en errorDetail;
+      :errorsCount += 1;
+    endif
+    :processed += 1;
+    :Pausa de 200 ms;
+  endwhile (no)
+  :Marcar el lote como COMPLETED;
+endwhile (no)
+
+stop
+
+@enduml
